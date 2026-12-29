@@ -1,1 +1,1 @@
-Henüz tamamlanmadi
+Henüz tamamlanmadı.

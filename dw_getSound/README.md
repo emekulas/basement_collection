@@ -1,6 +1,6 @@
 # Interactive Toy Enhancement System
 
-![Interactive Toy Example](https://github.com/smrtkrft/basement_collection/raw/main/dw_getSound/assets/darth_vader_pop.jpg)
+![Interactive Toy Example](https://github.com/emekulas/basement_collection/raw/main/dw_getSound/assets/darth_vader_pop.jpg)
 
 ## 🎮 About Interactive Toys
 
@@ -98,7 +98,7 @@ DFPlayer Mini:
 
 ## 🛠️ Hardware Components
 
-![Hardware Components](https://github.com/smrtkrft/basement_collection/raw/main/dw_getSound/assets/hardware_components.jpg)
+![Hardware Components](https://github.com/emekulas/basement_collection/raw/main/dw_getSound/assets/hardware_components.jpg)
 
 ### Essential Components (Left 3 items)
 

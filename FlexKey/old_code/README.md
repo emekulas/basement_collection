@@ -2,8 +2,8 @@
 
 **Version:** 1.0.0  
 **Hardware:** XIAO ESP32-C6, PN532 NFC/RFID Reader  
-**Author:** SmartKraft  
-**Website:** [smartkraft.ch/FlexKey](https://smartkraft.ch/FlexKey)
+**Author:** RE\*maker  
+**Website:** [remaker.ch](https://remaker.ch)
 
 ---
 
@@ -112,11 +112,11 @@ Relay Module:
 
 3. **Clone or Download FlexKey:**
    ```bash
-   git clone https://github.com/smrtkrft/FlexKey.git
+   git clone https://github.com/emekulas/basement_collection.git
    ```
 
 4. **Open FlexKey.ino:**
-   - File → Open → Navigate to FlexKey/FlexKey.ino
+   - File → Open → Navigate to basement_collection/FlexKey/old_code/FlexKey.ino
 
 5. **Configure Board:**
    - Tools → Board → ESP32 Arduino → XIAO_ESP32C6
@@ -399,18 +399,18 @@ This project is licensed under the MIT License.
 
 ## 📞 Support
 
-- **Website:** [smartkraft.ch/FlexKey](https://smartkraft.ch/FlexKey)
-- **GitHub:** [github.com/smrtkrft/FlexKey](https://github.com/smrtkrft/FlexKey)
-- **Email:** info@smartkraft.ch
+- **Website:** [remaker.ch](https://remaker.ch)
+- **GitHub:** [github.com/emekulas/basement_collection](https://github.com/emekulas/basement_collection/tree/main/FlexKey/old_code)
+- **Email:** hallo@remaker.ch
 
 ---
 
 ## 🙏 Credits
 
-- **Author:** SmartKraft
+- **Author:** RE\*maker
 - **PN532 Library:** Adafruit Industries
 - **Terminal Design:** Inspired by DMF project aesthetics
 
 ---
 
-**Made with ❤️ by SmartKraft**
+**Made with ❤️ by RE\*maker**
