@@ -29,8 +29,8 @@
     ├─────┼─────┼─────┤ VCC (5V)                              │
     │     ├─────┼─────┤ GND                                   │
     │     │     │     │                                       │
-    │     │     │     │ RX  ←───────────────────── GPIO16     │
-    │     │     │     │ TX  ─────────────────────→ GPIO17     │
+    │     │     │     │ RX  ←───────────────────── GPIO22     │
+    │     │     │     │ TX  ─────────────────────→ GPIO23     │
     │     │     │     │                                       │
     │     │     │     │ SPK1 ──┐                              │
     │     │     │     │        │  ┌─────────────┐             │
@@ -57,8 +57,8 @@
 ║ GPIO 2        ║ LED 1 (Green) ║ WiFi status (Connected=ON)              ║
 ║ GPIO 21       ║ LED 2 (Blue)  ║ HTTP operation (Blinks)                 ║
 ║ GPIO 16       ║ LED 3 (Red)   ║ Audio playing (ON=Playing)              ║
-║ GPIO 22       ║ DFPlayer TX   ║ UART RX (ESP to DFPlayer)               ║
-║ GPIO 23       ║ DFPlayer RX   ║ UART TX (DFPlayer to ESP)               ║
+║ GPIO 22       ║ DFPlayer RX   ║ UART TX (ESP to DFPlayer)               ║
+║ GPIO 23       ║ DFPlayer TX   ║ UART RX (DFPlayer to ESP)               ║
 ║ 5V            ║ DFPlayer VCC  ║ Power supply (min 500mA recommended)    ║
 ║ GND           ║ Common GND    ║ All GNDs must be connected together     ║
 ╚═══════════════╩═══════════════╩═════════════════════════════════════════╝

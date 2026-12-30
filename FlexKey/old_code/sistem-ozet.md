@@ -151,14 +151,14 @@ Sketch → Upload (Ctrl+U)
 PN532 NFC:
   VCC → 3.3V
   GND → GND
-  SDA → D4 (GPIO6)
-  SCL → D5 (GPIO7)
+  SDA → D4 (GPIO22)
+  SCL → D5 (GPIO23)
 
 Buton:
-  → D1 (GPIO2) + GND
+  → D2 (GPIO2) + GND
 
 Röle:
-  → D0 (GPIO3)
+  → GPIO3 (kartın D0 pini değil, README'deki nota bak)
 ```
 
 ---

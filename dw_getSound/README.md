@@ -56,11 +56,11 @@ HTTP request triggering system controlled by DFPlayer Mini, activated by button 
 | D0          | 0    | -                  |
 | D1          | 1    | -                  |
 | D2          | 2    | LED1 (Status)      |
-| D3          | 21   | -                  |
-| D4          | 22   | -                  |
-| D5          | 23   | -                  |
-| D6          | 16   | DFPlayer RX (TX)   |
-| D7          | 17   | DFPlayer TX (RX)   |
+| D3          | 21   | LED2 (Audio)       |
+| D4          | 22   | DFPlayer RX (TX)   |
+| D5          | 23   | DFPlayer TX (RX)   |
+| D6          | 16   | LED3 (Optional)    |
+| D7          | 17   | -                  |
 | D8          | 19   | -                  |
 | D9          | 20   | Button             |
 | D10         | 18   | -                  |
@@ -75,8 +75,8 @@ HTTP request triggering system controlled by DFPlayer Mini, activated by button 
 │ D2  (GPIO2)  ─── LED1 (Status) ─ 220Ω┤GND
 │ D3  (GPIO21) ─── LED2 (Audio) ─ 220Ω┤GND
 │ D6  (GPIO16) ─── LED3 (Optional) ─220Ω┤GND
-│ D6  (GPIO16) ─── DFPlayer RX       │
-│ D7  (GPIO17) ─── DFPlayer TX       │
+│ D4  (GPIO22) ─── DFPlayer RX       │
+│ D5  (GPIO23) ─── DFPlayer TX       │
 │ 5V           ─── DFPlayer VCC      │
 │ GND          ─── DFPlayer GND      │
 └────────────────────────────────────┘
@@ -85,7 +85,7 @@ DFPlayer Mini:
 ┌────────────────────────┐
 │  [VCC] [RX] [TX] [GND] │
 │    │     │    │     │  │
-│    5V   16   17   GND  │
+│    5V   22   23   GND  │
 │                        │
 │  [SPK1] [SPK2]         │
 │     │      │           │
