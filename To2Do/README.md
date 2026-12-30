@@ -1,5 +1,7 @@
 # To2Do
-To-Do list with an OLED screen, developed with Esp32, capable of sending email notifications
 
+A to-do list on a small OLED screen. Tasks are edited in the browser and stay on the device. ESP32-C6, SSD1306 display, one button.
 
-bu sistem gecici olarak gereksik görülerek ertelendi.
+**Status:** on hold. It turned out not to be needed for now.
+
+The Arduino sketch is in [`To2Do`](To2Do).

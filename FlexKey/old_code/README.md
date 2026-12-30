@@ -1,5 +1,7 @@
 # FlexKey - RFID Access Control System
 
+> **Withdrawn.** Card reading gets blocked during use. The battery and DC supply are the suspected cause; ferrites are the next thing to try. Until that is solved, the code is kept here as a backup.
+
 **Version:** 1.0.0  
 **Hardware:** XIAO ESP32-C6, PN532 NFC/RFID Reader  
 **Author:** RE\*maker  
@@ -64,29 +66,31 @@ FlexKey is a complete RFID-based access control system with web configuration in
 
 | Component | ESP32-C6 Pin | GPIO |
 |-----------|--------------|------|
-| PN532 SDA | D4 | GPIO6 |
-| PN532 SCL | D5 | GPIO7 |
-| Button | D1 | GPIO2 |
-| Relay | D0 | GPIO3 |
-| Status LED (optional) | D10 | GPIO10 |
+| PN532 SDA | D4 | GPIO22 |
+| PN532 SCL | D5 | GPIO23 |
+| Button | D2 | GPIO2 |
+| Relay | see note | GPIO3 |
+| Status LED (optional) | see note | GPIO10 |
+
+> **Note:** the code uses GPIO3 for the relay and GPIO10 for the LED, but D0 is GPIO0 and D10 is GPIO18 on this board. To use D0 and D10, set `PIN_RELAY` to 0 and `PIN_STATUS_LED` to 18 in `FlexKey_Config.h`. This change has not been tested.
 
 ### Wiring Diagram
 ```
 PN532 NFC Reader:
   VCC  → 3.3V
   GND  → GND
-  SDA  → D4 (GPIO6)
-  SCL  → D5 (GPIO7)
+  SDA  → D4 (GPIO22)
+  SCL  → D5 (GPIO23)
 
 Button:
-  One side → D1 (GPIO2)
+  One side → D2 (GPIO2)
   Other side → GND
   (Internal pullup enabled)
 
 Relay Module:
   VCC  → 5V or 3.3V (check module specs)
   GND  → GND
-  IN   → D0 (GPIO3)
+  IN   → relay pin (see note)
 ```
 
 ---
